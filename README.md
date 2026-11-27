@@ -2,7 +2,7 @@
 
 <p align="left">
   <a href="https://dashboard.oxylabs.io"><img src="https://img.shields.io/badge/%F0%9F%9A%80_Get_Started-FF6B35?style=for-the-badge" alt="Get started"></a>
-  <a href="https://developers.oxylabs.io/products/web-api"><img src="https://img.shields.io/badge/%F0%9F%93%9A_Documentation-4A90E2?style=for-the-badge" alt="Documentation"></a>
+  <a href="https://developers.oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=tiktok-media-scraper&utm_campaign=banner&groupid=877"><img src="https://img.shields.io/badge/%F0%9F%93%9A_Documentation-4A90E2?style=for-the-badge" alt="Documentation"></a>
   <a href="https://dashboard.oxylabs.io"><img src="https://img.shields.io/badge/%F0%9F%93%8A_Dashboard-2EA44F?style=for-the-badge" alt="Dashboard"></a>
   <a href="https://discord.gg/Pds3gBmKMH"><img src="https://img.shields.io/badge/%F0%9F%92%AC_Discord-5865F2?style=for-the-badge" alt="Discord"></a>
   <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/%E2%96%B6%EF%B8%8F_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
@@ -10,7 +10,7 @@
 
 # Web API TikTok Media Scraper
 
-A developer-friendly overview of the TikTok media scraper available in Oxylabs [Web API](https://developers.oxylabs.io/). Use this repository to understand what the scraper does, how a request flows from a TikTok video URL to a file in your storage bucket, and which parameters you can control.
+A developer-friendly overview of the TikTok media scraper available in Oxylabs [Web API](https://developers.oxylabs.io/?utm_source=github&utm_medium=referral&utm_content=tiktok-media-scraper&groupid=877). Use this repository to understand what the scraper does, how a request flows from a TikTok video URL to a file in your storage bucket, and which parameters you can control.
 
 > Part of the Oxylabs Web API family. See the main Web API repository: **[Web API repository](https://github.com/oxylabs/web-api)**
 
@@ -50,7 +50,7 @@ In short, it works as a TikTok video scraper for the video files themselves, and
 - **Built for async and batch workflows.** Submit jobs, then get notified through a webhook when they finish.
 - **Flexible URL input.** Standard video links, embed links, and short links (`vm.` and `vt.`) are accepted, with or without `http://`, `https://`, `www.`, or query strings.
 - **Clear failure signals.** Videos that can't be downloaded fail with a media-specific error code (`11201`–`11304`).
-- **One endpoint, more than TikTok.** The same `/media` endpoint also downloads videos from BiliBili. Web API also includes dedicated YouTube media scrapers. See the [media scrapers documentation](https://developers.oxylabs.io/api-reference/dedicated-scrapers/media-scrapers).
+- **One endpoint, more than TikTok.** The same `/media` endpoint also downloads videos from BiliBili. Web API also includes dedicated YouTube media scrapers. See the [media scrapers documentation](https://developers.oxylabs.io/api-reference/dedicated-scrapers/media-scrapers?utm_source=github&utm_medium=referral&utm_content=tiktok-media-scraper&groupid=877).
 
 ## How the Oxylabs TikTok media scraper works with Web API
 
@@ -116,7 +116,7 @@ print(response.status_code)
 print(response.json())
 ```
 
-> Replace `YOUR_API_KEY`, the video URL, and the storage `url` with your own values. For storage setup and other details, follow the [Web API documentation](https://developers.oxylabs.io/api-reference/dedicated-scrapers/media-scrapers).
+> Replace `YOUR_API_KEY`, the video URL, and the storage `url` with your own values. For storage setup and other details, follow the [Web API documentation](https://developers.oxylabs.io/api-reference/dedicated-scrapers/media-scrapers?utm_source=github&utm_medium=referral&utm_content=tiktok-media-scraper&groupid=877).
 
 ## Request parameters
 
@@ -130,7 +130,7 @@ print(response.json())
 **Good to know**
 
 - Storage types `s3`, `s3_gzip`, `s3_compatible`, and `tos` are validated. An invalid value returns `400` before the request is created.
-- Videos that can't be downloaded fail with a media-specific error code (`11201`–`11304`). See [media error codes](https://developers.oxylabs.io/api-reference/errors-and-status-codes#media-specific-errors) in the documentation.
+- Videos that can't be downloaded fail with a media-specific error code (`11201`–`11304`). See [media error codes](https://developers.oxylabs.io/api-reference/errors-and-status-codes?utm_source=github&utm_medium=referral&utm_content=tiktok-media-scraper&groupid=877#media-specific-errors) in the documentation.
 
 ## Output
 
@@ -214,15 +214,15 @@ Yes. The maximum video length is 12 hours and the maximum download time is 1 hou
 Set a `callback_url`. Web API will send the finished job to that webhook.
 
 **What happens if a video can't be downloaded?**
-The job fails with a media-specific error code (`11201`–`11304`). See the [media error codes](https://developers.oxylabs.io/api-reference/errors-and-status-codes#media-specific-errors).
+The job fails with a media-specific error code (`11201`–`11304`). See the [media error codes](https://developers.oxylabs.io/api-reference/errors-and-status-codes?utm_source=github&utm_medium=referral&utm_content=tiktok-media-scraper&groupid=877#media-specific-errors).
 
 **Can I use the same endpoint for other platforms?**
-The `/media` endpoint also supports BiliBili video URLs. Web API additionally offers dedicated YouTube media scrapers. See the [media scrapers documentation](https://developers.oxylabs.io/api-reference/dedicated-scrapers/media-scrapers).
+The `/media` endpoint also supports BiliBili video URLs. Web API additionally offers dedicated YouTube media scrapers. See the [media scrapers documentation](https://developers.oxylabs.io/api-reference/dedicated-scrapers/media-scrapers?utm_source=github&utm_medium=referral&utm_content=tiktok-media-scraper&groupid=877).
 
 ## Learn more
 
-- [Media scrapers documentation](https://developers.oxylabs.io/api-reference/dedicated-scrapers/media-scrapers)
-- [Media error codes](https://developers.oxylabs.io/api-reference/errors-and-status-codes#media-specific-errors)
+- [Media scrapers documentation](https://developers.oxylabs.io/api-reference/dedicated-scrapers/media-scrapers?utm_source=github&utm_medium=referral&utm_content=tiktok-media-scraper&groupid=877)
+- [Media error codes](https://developers.oxylabs.io/api-reference/errors-and-status-codes?utm_source=github&utm_medium=referral&utm_content=tiktok-media-scraper&groupid=877#media-specific-errors)
 - [Web API repository](https://github.com/oxylabs/web-api)
 - [Web API Agent-Skills](https://github.com/oxylabs/web-api-skills)
 
