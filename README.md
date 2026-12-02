@@ -72,7 +72,7 @@ This endpoint supports **async** and **batch** modes. Since delivery goes to a s
 
 ## Code example
 
-Before you start, create a Web API instance in the [Oxylabs dashboard](https://dashboard.oxylabs.io/en/registration) and copy your API key. You can start for free.
+Before you start, create a Web API instance in the [Oxylabs dashboard](https://dashboard.oxylabs.io/en/registration?utm_source=github&utm_medium=referral&utm_content=tiktok-media-scraper&groupid=877) and copy your API key. You can start for free.
 
 #### cURL
 
