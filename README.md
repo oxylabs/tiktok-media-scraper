@@ -170,13 +170,17 @@ The TikTok media scraper is asynchronous: your request **submits a job**, it doe
 
 ## Practical use cases
 
+
 Here are some ways developers use a TikTok video scraper like this one:
 
-- **Build video archives.** Save TikTok videos to your own S3, GCS, S3-compatible, or TOS bucket for storage on your side.
-- **Feed downstream pipelines.** Deliver files to a bucket that your processing, analysis, or machine learning workflows already read from.
-- **Collect media in bulk.** Use batch mode to process many video URLs without building your own download infrastructure.
-- **Control storage cost and fidelity.** Choose `worst` or a low resolution when you need lightweight files, and `best`, 4K, or 8K when quality matters.
-- **Automate with webhooks.** Trigger your own logic as soon as a job finishes by setting a `callback_url`.
+| Use case | What the scraper does |
+| --- | --- |
+| Build video archives | Saves TikTok videos to your own S3, GCS, S3-compatible or TOS bucket |
+| Feed downstream pipelines | Delivers files to a bucket your processing or machine learning workflows already read |
+| Collect media in bulk | Processes many video URLs in batch mode, with no download infrastructure of your own |
+| Control storage cost and fidelity | Takes `worst` or a low resolution for lightweight files, `best`, 4K or 8K when quality matters |
+| Automate with webhooks | Calls a `callback_url` as soon as a job finishes, so your own logic can run |
+| Keep collection reproducible | Records the source URL and settings with each file, so a run can be repeated |
 
 ## Why choose Oxylabs
 
